@@ -7,6 +7,7 @@ The technology stack:
   * For the deplyment I used Heroku
   * For the documention I used wiki.js
   * To menage all the project I used Monday and Git
+
 The project goal is to build a Mengment events system for IMJ.
 <br>
 
