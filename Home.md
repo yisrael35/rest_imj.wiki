@@ -11,6 +11,9 @@ The technology stack:
 The project goal is to build a Mengment events system for IMJ.
 <br>
 
+### Our wiki website
+[wiki-imj](https://wiki-imj.herokuapp.com/)
+
 
 ### about me
 #### Yisrael Bar-Or
