@@ -1,4 +1,4 @@
-<h1> WebSocket</h1>
+<h1> WebSocket Protocol</h1>
 
 ## Login
 In order to connect to the ws you need pass the following url: 
