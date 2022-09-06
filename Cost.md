@@ -1,4 +1,3 @@
-# Cost
 CRUD actions for costs in IMJ:
 <br/>
 
