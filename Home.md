@@ -3,8 +3,8 @@ I built this project for The Israel Museum, Jerusalem.
 The technology stack:
   * For the DB I used MySQL
   * For the FrontEnd I used React with Redux
-  * For the BackEnd I used REST-API (NodeJS)
-  * For the deplyment I used Heroku/AWS - ec2
+  * For the BackEnd I used REST-API, WebSocket (NodeJS), RabbitMQ 
+  * For the deplyment I used AWS - ec2
   * For the documention I used wiki.js
   * To menage all the project I used Monday and Git
 
