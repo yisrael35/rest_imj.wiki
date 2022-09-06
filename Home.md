@@ -13,7 +13,25 @@ The project goal is to build a Mengment events system for IMJ.
 
 ### Our wiki website
 [wiki-imj](https://wiki-imj.herokuapp.com/)
-
+ 
+Wiki pages:
+<ol>
+  <li> <a href="https://github.com/yisrael35/rest_imj/wiki/Auth"> auth </a> </li>
+  <li> bid </li>
+  <li> balance service </li>
+  <li> client </li>
+  <li> cost </li>
+  <li> csv </li>
+  <li> event </li>
+  <li> event_type </li>
+  <li> forgot_password </li>
+  <li> location </li>
+  <li> pdf </li>
+  <li> schedule_event </li>
+  <li> supplier </li>
+  <li> user </li>
+  <li> utils </li>
+</ol>
 
 ### about me
 #### Yisrael Bar-Or
