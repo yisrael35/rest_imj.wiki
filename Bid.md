@@ -1,5 +1,3 @@
-
-## Bid
 ### create a new Bid
  
 
