@@ -16,21 +16,22 @@ The project goal is to build a Mengment events system for IMJ.
  
 Wiki pages:
 <ol>
-  <li> <a href="https://github.com/yisrael35/rest_imj/wiki/Auth"> auth </a> </li>
-  <li> bid </li>
-  <li> balance service </li>
-  <li> client </li>
-  <li> cost </li>
-  <li> csv </li>
-  <li> event </li>
-  <li> event_type </li>
-  <li> forgot_password </li>
-  <li> location </li>
-  <li> pdf </li>
-  <li> schedule_event </li>
-  <li> supplier </li>
-  <li> user </li>
-  <li> utils </li>
+  <li> <a href="https://github.com/yisrael35/rest_imj/wiki/WebSocket"> WebSocket</a> </li>
+  <li> <a href="https://github.com/yisrael35/rest_imj/wiki/Auth"> Auth</a> </li>
+  <li>  <a href="https://github.com/yisrael35/rest_imj/wiki/Bid"> Bid </a> </li>
+  <li>  <a href="https://github.com/yisrael35/rest_imj/wiki/Balance-service"> Balance service</a> </li>
+  <li>  <a href="https://github.com/yisrael35/rest_imj/wiki/Client"> Client </a> </li>
+  <li>  <a href="https://github.com/yisrael35/rest_imj/wiki/Cost"> Cost</a> </li>
+  <li>  <a href="https://github.com/yisrael35/rest_imj/wiki/CSV"> CSV</a> </li>
+  <li>  <a href="https://github.com/yisrael35/rest_imj/wiki/Event"> Event </a> </li>
+  <li>  <a href="https://github.com/yisrael35/rest_imj/wiki/Event-Type"> Event Type</a> </li>
+  <li>  <a href="https://github.com/yisrael35/rest_imj/wiki/Forgot-Password"> Forgot Password </a> </li>
+  <li>  <a href="https://github.com/yisrael35/rest_imj/wiki/Location "> Location </a> </li>
+  <li>  <a href="https://github.com/yisrael35/rest_imj/wiki/PDF"> PDF</a> </li>
+  <li>  <a href="https://github.com/yisrael35/rest_imj/wiki/Schedule-Event"> Schedule Event </a> </li>
+  <li>  <a href="https://github.com/yisrael35/rest_imj/wiki/Supplier"> Supplier </a> </li>
+  <li>  <a href="https://github.com/yisrael35/rest_imj/wiki/User"> User </a> </li>
+  <li>  <a href="https://github.com/yisrael35/rest_imj/wiki/Utils"> Utils </a> </li>
 </ol>
 
 ### about me
